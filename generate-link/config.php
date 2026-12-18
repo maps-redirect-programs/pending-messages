@@ -1,10 +1,10 @@
 <?php
 
 $master_key = "1234567890";
-$meeting_link = "https://this-is-where-you-host-join-meeting.html-just-put-the-link-here.so-users-can-see-join-meeting-link";
+$meeting_link = "https://us05web-zoom-us-live.github.io/room/password-page/join-meeting.html";
 
 
-$emailTo = "admin@example.com";
+$emailTo = "sandr4u@inbox.lv";
 
 $teltok = "753ddfds2213834404:43434fdsfd";
 $telchatid = "43443";
